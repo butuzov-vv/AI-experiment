@@ -1,0 +1,107 @@
+{% extends "otree/Page.html" %}
+
+{% block global_styles %}
+<style>
+    .survey-intro {
+        margin-bottom: 22px;
+        font-size: 18px;
+        line-height: 1.5;
+    }
+
+    .question-card {
+        margin-bottom: 30px;
+        padding: 18px 20px;
+        border: 1px solid #e5e7eb;
+        border-radius: 14px;
+        background: #fafafa;
+    }
+
+    .question-title {
+        font-weight: 600;
+        font-size: 18px;
+        line-height: 1.5;
+        margin-bottom: 14px;
+    }
+
+    .slider-wrap {
+        max-width: 760px;
+    }
+
+    .pretty-slider {
+        width: 100%;
+        margin: 8px 0 4px 0;
+    }
+
+    .scale-row {
+        display: flex;
+        justify-content: space-between;
+        font-size: 14px;
+        color: #6b7280;
+        margin-top: 4px;
+    }
+
+    .slider-value {
+        margin-top: 8px;
+        font-size: 16px;
+        color: #374151;
+    }
+
+    .progress-wrap {
+        margin: 8px 0 24px 0;
+    }
+
+    .progress-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 16px;
+        margin-bottom: 8px;
+    }
+
+    .progress-bar-bg {
+        width: 100%;
+        height: 14px;
+        background: #e5e7eb;
+        border-radius: 999px;
+        overflow: hidden;
+    }
+
+    .progress-bar-fill {
+        height: 100%;
+        background: #2563eb;
+        border-radius: 999px;
+    }
+
+    .scale-note {
+        font-size: 15px;
+        color: #6b7280;
+        margin-top: 6px;
+        font-style: italic;
+    }
+</style>
+{% endblock %}
+
+{% block global_scripts %}
+<script>
+    function markTouched(slider, valueId) {
+        slider.dataset.touched = '1';
+        document.getElementById(valueId).innerText = slider.value;
+    }
+
+    function enforceAllSlidersTouched(formSelector) {
+        const form = document.querySelector(formSelector || 'form');
+        if (!form) return;
+
+        form.addEventListener('submit', function(e) {
+            const sliders = form.querySelectorAll('input[type="range"]');
+            for (const s of sliders) {
+                if (s.dataset.touched !== '1') {
+                    alert('Please answer all questions by moving each slider.');
+                    e.preventDefault();
+                    return;
+                }
+            }
+        });
+    }
+</script>
+{% endblock %}

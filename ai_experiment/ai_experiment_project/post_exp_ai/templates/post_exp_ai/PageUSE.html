@@ -1,0 +1,33 @@
+{% extends "global/Page.html" %}
+{% block title %}AI Use / Experience{% endblock %}
+{% block content %}
+
+{% include "post_exp_ai/ProgressBar.html" %}
+
+<p>
+<i>
+Response scale: 1–10<br>
+</i>
+</p>
+
+{{ formfield 'use_1' }}
+<p>
+<i>
+1 = never; 10 = very often<br>
+</i>
+</p>
+{{ formfield 'use_2' }}
+<p>
+<i>
+1 = not skilled at all; 10 = very skilled<br>
+</i>
+</p>
+{{ formfield 'use_3' }}
+<p>
+<i>
+1 = not useful at all; 10 = extremely useful<br>
+</i>
+</p>
+
+{% next_button %}
+{% endblock %}

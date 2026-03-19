@@ -1,0 +1,45 @@
+{% extends "global/Page.html" %}
+{% block title %}Mental Model of AI in Games{% endblock %}
+{% block content %}
+
+{% include "post_exp_ai/ProgressBar.html" %}
+
+<p>
+<i>
+Response scale: 1–10<br>
+</i>
+</p>
+
+{{ formfield 'mm_1' }}
+<p>
+<i>
+1 = strongly disagree; 10 = strongly agree<br>
+</i>
+</p>
+{{ formfield 'mm_2' }}
+<p>
+<i>
+1 = much easier to predict the human; 10 = much easier to predict the AI<br>
+</i>
+</p>
+{{ formfield 'mm_3' }}
+<p>
+<i>
+1 = strongly disagree; 10 = strongly agree<br>
+</i>
+</p>
+{{ formfield 'mm_4' }}
+<p>
+<i>
+1 = strongly disagree; 10 = strongly agree<br>
+</i>
+</p>
+{{ formfield 'mm_5' }}
+<p>
+<i>
+1 = strongly disagree; 10 = strongly agree<br>
+</i>
+</p>
+
+{% next_button %}
+{% endblock %}

@@ -1,0 +1,27 @@
+{% extends "global/Page.html" %}
+{% block title %}Verification / Skepticism{% endblock %}
+{% block content %}
+
+{% include "post_exp_ai/ProgressBar.html" %}
+
+<p>
+<i>
+Response scale: 1 = never, 10 = always<br>
+</i>
+</p>
+
+{{ formfield 'ver_1' }}
+<p>
+<i>
+1 = never, 10 = always<br>
+</i>
+</p>
+{{ formfield 'ver_3' }}
+<p>
+<i>
+1 = never skip verification; 10 = always skip verification<br>
+</i>
+</p>
+
+{% next_button %}
+{% endblock %}
