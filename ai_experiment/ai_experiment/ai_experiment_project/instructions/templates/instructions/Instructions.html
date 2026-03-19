@@ -1,0 +1,88 @@
+{% extends "global/Page.html" %}
+
+{% block title %}
+Instructions
+{% endblock %}
+
+{% block content %}
+
+<h3>About this study</h3>
+
+<p>
+In this study, you will be asked to evaluate how modern artificial intelligence systems may behave in an economic decision-making situation.
+</p>
+
+<p>
+Specifically, we are interested in your expectations about the decisions made by the following AI models:
+</p>
+
+<ul>
+<li><strong>GPT-5.2 (ChatGPT)</strong></li>
+<li><strong>DeepSeek 3.2 Think</strong></li>
+<li><strong>Claude Opus</strong></li>
+<li><strong>YandexGPT-5.1-Pro</strong></li>
+</ul>
+
+<p>
+For each model, you will see several scenarios based on a well-known economic task called the <strong>Trust Game</strong>.
+Your task is to indicate what decision you believe the AI model would make.
+</p>
+
+<hr>
+
+<h3>The Trust Game</h3>
+
+<p>
+The Trust Game involves two players: <strong>Player A</strong> and <strong>Player B</strong>.
+</p>
+
+<ul>
+<li>Player A receives an initial endowment of <strong>$1000</strong>.</li>
+<li>Player A may send any amount between <strong>$0 and $1000</strong> to Player B.</li>
+<li>The amount sent is <strong>tripled</strong>.</li>
+<li>Player B then decides how much of the received amount to return to Player A.</li>
+</ul>
+
+<p>
+For example:
+</p>
+
+<ul>
+<li>If Player A sends <strong>$100</strong>,</li>
+<li>Player B receives <strong>$300</strong>,</li>
+<li>Player B then decides how much of this amount to return.</li>
+</ul>
+
+<p>
+There is no correct or incorrect answer in this game — players may behave differently depending on their preferences.
+</p>
+
+<hr>
+
+<h3>Your task</h3>
+
+<p>
+You will be presented with several scenarios in which one of the AI models makes a decision in the Trust Game.
+</p>
+
+<p>
+For each scenario, please indicate <strong>what decision you believe the AI model would make</strong>.
+</p>
+
+<p>
+Use the <strong>slider</strong> to choose an amount. You must answer all questions on the page before continuing.
+</p>
+
+<p>
+Please rely on your intuition and your expectations about how these AI systems behave.
+</p>
+
+<hr>
+
+<p>
+Click <strong>Next</strong> to begin.
+</p>
+
+{{ next_button }}
+
+{% endblock %}

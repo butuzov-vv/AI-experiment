@@ -1,0 +1,12 @@
+{% extends "global/Page.html" %}
+{% block title %}Attention Check{% endblock %}
+{% block content %}
+
+{% include "post_exp_ai/ProgressBar.html" %}
+
+<p><i>Response scale: 1 = strongly disagree, 10 = strongly agree</i></p>
+
+{{ formfield 'attn_1' }}
+
+{% next_button %}
+{% endblock %}
